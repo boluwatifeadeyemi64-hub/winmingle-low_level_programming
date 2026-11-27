@@ -6,6 +6,7 @@
 
 int main() {
 	write(1, "_putchar" , 8);
+	write(1, "_putchar", 8);
 	return(0);
 }
 
